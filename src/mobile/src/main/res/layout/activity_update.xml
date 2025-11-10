@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activity.ActivityUpdate">
+
+    <RelativeLayout
+        android:id="@+id/updateContent"
+        android:visibility="gone"
+        android:layout_marginBottom="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:layout_margin="10dp"
+            android:id="@+id/updateChangeSet"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="120dp"/>
+
+        <Button
+            android:layout_alignParentBottom="true"
+            android:id="@+id/updateStartInstall"
+            style="?android:textAppearanceSmall"
+            android:layout_margin="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/button_rounded_green"
+            android:text="INSTALL NEW VERSION"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/linlaHeaderProgress"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="visible" >
+
+        <ProgressBar
+            android:id="@+id/pbHeaderProgress"
+            android:indeterminate="true"
+            android:indeterminateDrawable="@drawable/loading_process"
+            android:layout_width="42dp"
+            android:layout_height="42dp" >
+        </ProgressBar>
+    </RelativeLayout>
+
+    <include layout="@layout/menu_bottom" />
+</RelativeLayout>

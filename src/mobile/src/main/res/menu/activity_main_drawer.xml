@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            app:actionLayout="@layout/nav_drawer_counter"
+            android:id="@+id/nav_pmlist"
+            android:icon="@drawable/ic_message_black_24dp"
+            android:title="@string/menu_left_pmlist" />
+        <item
+            android:id="@+id/nav_tickets"
+            android:icon="@drawable/ic_live_help_black_24dp"
+            android:title="@string/menu_left_support" />
+    </group>
+
+    <item android:id="@+id/nav_vendor_group" android:title="@string/menu_left_vendors" android:visible="false">
+        <menu>
+            <item
+                android:id="@+id/nav_vendor_verify"
+                android:icon="@drawable/ic_verified_user_black_24dp"
+                android:title="@string/menu_left_verify_account" />
+            <item
+                android:id="@+id/nav_vendor_add_new_item"
+                android:icon="@drawable/ic_add_box_black_24dp"
+                android:title="@string/menu_left_vendor_add_new_item" />
+            <item
+                android:id="@+id/nav_vendor_shop"
+                android:icon="@drawable/ic_shopping_basket_black_24dp"
+                android:title="@string/menu_left_vendor_shop" />
+        </menu>
+    </item>
+
+    <item android:id="@+id/nav_other_group" android:title="@string/menu_left_other">
+        <menu>
+            <item
+                android:id="@+id/nav_settings"
+                android:icon="@drawable/ic_settings_black_24dp"
+                android:title="@string/menu_left_settings" />
+            <item
+                android:id="@+id/nav_help"
+                android:icon="@drawable/ic_help_outline_black_24dp"
+                android:title="@string/menu_left_help" />
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_exit_to_app_black_24dp"
+                android:title="@string/menu_left_logout" />
+        </menu>
+    </item>
+</menu>

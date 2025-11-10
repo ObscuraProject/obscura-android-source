@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/backgroundMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    tools:context=".activity.ActivityCalc">
+
+    <TextView
+        android:id="@+id/calcinfoTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="30dp"
+        android:textSize="30sp" />
+
+    <EditText
+        android:id="@+id/calceditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/calcinfoTextView"
+        android:enabled="false"
+        android:gravity="bottom"
+        android:lines="2"
+        android:maxLines="2"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/calcbuttonSeven"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/calceditText"
+        android:text="7"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/calcbuttonEight"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/calceditText"
+        android:layout_toRightOf="@id/calcbuttonSeven"
+        android:text="8"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/calcbuttonNine"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/calceditText"
+        android:layout_toRightOf="@id/calcbuttonEight"
+        android:text="9"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/calcbuttonFour"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/calcbuttonSeven"
+        android:text="4"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/calcbuttonFive"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignRight="@id/calcbuttonEight"
+        android:layout_below="@id/calcbuttonEight"
+        android:text="5"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/calcbuttonSix"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignRight="@id/calcbuttonNine"
+        android:layout_below="@id/calcbuttonNine"
+        android:text="6"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/calcbuttonOne"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/calcbuttonFour"
+        android:text="1"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/calcbuttonTwo"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignRight="@id/calcbuttonEight"
+        android:layout_below="@id/calcbuttonFive"
+        android:text="2"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/calcbuttonThree"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignRight="@id/calcbuttonNine"
+        android:layout_below="@id/calcbuttonSix"
+        android:text="3"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/calcbuttonDot"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/calcbuttonOne"
+        android:text="."
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/calcbuttonZero"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignRight="@id/calcbuttonEight"
+        android:layout_below="@id/calcbuttonTwo"
+        android:text="0"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/calcbuttonEqual"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignRight="@id/calcbuttonNine"
+        android:layout_below="@id/calcbuttonThree"
+        android:text="="
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/calcbuttonDivide"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/calcbuttonNine"
+        android:layout_toRightOf="@id/calcbuttonNine"
+        android:text="/"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/calcbuttonMultiply"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/calcbuttonSix"
+        android:layout_toRightOf="@id/calcbuttonSix"
+        android:text="*"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/calcbuttonSubtract"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/calcbuttonThree"
+        android:layout_toRightOf="@id/calcbuttonThree"
+        android:text="-"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/calcbuttonAdd"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/calcbuttonEqual"
+        android:layout_toRightOf="@id/calcbuttonEqual"
+        android:text="+"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/calcbuttonClear"
+        style="@style/Widget.AppCompat.Button.Borderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignRight="@id/calcbuttonAdd"
+        android:layout_below="@id/calcbuttonAdd"
+        android:layout_marginTop="@dimen/activity_vertical_margin"
+        android:text="C"
+        android:textSize="20sp" />
+</RelativeLayout>

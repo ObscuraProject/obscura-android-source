@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+<!--    <GridView-->
+<!--        android:background="@color/gray"-->
+<!--        android:id="@+id/gridviewStoreItems"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:columnWidth="180dp"-->
+<!--        android:numColumns="auto_fit"-->
+<!--        android:scrollbars="horizontal"-->
+<!--        android:layout_height="match_parent"-->
+<!--        android:stretchMode="spacingWidthUniform"/>-->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/itemsStoreRecycle"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/grey"/>
+
+    <TextView
+        android:id="@+id/emptyElement"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:text="@string/list_item_empty"
+        android:textColor="#525252"
+        android:textSize="19.0sp"
+        android:visibility="gone" />
+</RelativeLayout>

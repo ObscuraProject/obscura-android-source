@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/backgroundMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:openDrawer="start"
+    android:background="@color/grey">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+<!--        <ListView-->
+<!--            android:id="@+id/packagesListView"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="match_parent"-->
+<!--            android:layout_marginBottom="50dp"-->
+<!--            android:background="@color/grey"-->
+<!--            android:longClickable="true"-->
+<!--            android:divider="@android:color/transparent"-->
+<!--            android:visibility="gone"-->
+<!--            android:dividerHeight="0.0sp"-->
+<!--            >-->
+<!--        </ListView>-->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/packagesRecycle"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginBottom="50dp"
+                android:divider="@android:color/transparent"
+                android:visibility="gone"
+                android:dividerHeight="0.0sp"
+                android:background="@color/grey"/>
+        <include layout="@layout/menu_bottom" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/linlaHeaderProgress"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="visible" >
+
+        <ProgressBar
+            android:id="@+id/pbHeaderProgress"
+            android:indeterminate="true"
+            android:indeterminateDrawable="@drawable/loading_process"
+            android:layout_width="42dp"
+            android:layout_height="42dp" >
+        </ProgressBar>
+    </RelativeLayout>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabEitItemPackage"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end|bottom"
+        android:layout_marginBottom="65dp"
+        android:layout_marginEnd="15dp"
+        android:src="@drawable/ic_add_box_black_24dp" />
+</RelativeLayout>

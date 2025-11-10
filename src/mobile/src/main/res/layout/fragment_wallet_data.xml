@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ScrollView
+        android:id="@+id/ScrlView"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:paddingTop="55dp"
+        android:layout_marginBottom="50dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <!--<android.support.v4.widget.SwipeRefreshLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/swiperefresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">-->
+        <RelativeLayout
+            android:id="@+id/walletContentLayout"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/walletWalletData"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:visibility="visible">
+
+                <TextView
+                    android:visibility="gone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="15dp"
+                    android:text="@string/wallet_on_site_wallet"
+                    android:textStyle="bold"
+                    android:textSize="25dp"
+                    android:textColor="@color/black" />
+
+                <LinearLayout
+                    android:id="@+id/walletBacgroundQR"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/rounded_rect_shape"
+                    android:orientation="vertical"
+                    android:padding="15dp">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_vertical"
+                            android:textStyle="bold"
+                            android:text="@string/wallet_address"
+                            android:textColor="@color/dark_grey" />
+
+                        <LinearLayout
+                            android:id="@+id/walletDataCopy"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentRight="true"
+                            android:orientation="horizontal">
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginRight="10dp"
+                                android:text="Click to copy"
+                                android:textColor="@color/dark_grey" />
+
+                            <ImageView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:src="@drawable/ic_share_black_24dp"/>
+                        </LinearLayout>
+                    </RelativeLayout>
+
+                    <TextView
+                        android:id="@+id/paymentAddress"
+                        android:layout_marginTop="15dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textStyle="bold|italic"
+                        android:gravity="center"
+                        android:text="$14.55"
+                        android:textAlignment="gravity" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_vertical"
+                            android:layout_weight="1"
+                            android:textStyle="bold"
+                            android:text="@string/wallet_amount"
+                            android:textColor="@color/dark_grey" />
+
+                        <TextView
+                            android:id="@+id/paymentAmount"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="right|center_vertical"
+                            android:text="$14.55"
+                            android:textAlignment="gravity" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginTop="15dp"
+                        android:textStyle="bold"
+                        android:text="@string/wallet_scan_to_get"
+                        android:textColor="@color/dark_grey" />
+
+                    <ImageView
+                        android:id="@+id/walletQrCode"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/walletWithdrawLaberl"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    android:paddingLeft="15dp"
+                    android:text="@string/wallet_withdraw_btc"
+                    android:textStyle="bold"
+                    android:textSize="25dp"
+                    android:textColor="@color/black" />
+
+                <LinearLayout
+                    android:id="@+id/walletBackgroundSend"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    android:background="#FFFFFF"
+                    android:orientation="vertical"
+                    android:padding="15dp">
+
+                    <LinearLayout
+                        android:visibility="visible"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <EditText
+                            android:id="@+id/walletCapthca"
+                            android:layout_weight="1"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/wallet_captcha"/>
+
+                        <ImageView
+                            android:layout_weight="1"
+                            android:id="@+id/imgCapthca"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:scaleType="fitXY"
+                            android:layout_marginLeft="15dp"
+                            android:layout_marginRight="15dp" />
+                    </LinearLayout>
+
+                    <!--                        android:layout_marginTop="15dp"-->
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        >
+
+                        <EditText
+                            android:id="@+id/walletAddress"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:background="@drawable/rounded_textedit_input_grey"
+                            android:hint="@string/wallet_address"
+                            android:paddingLeft="15dp"
+                            android:paddingRight="15dp"
+                            android:layout_marginRight="65dp"
+                            />
+
+                        <ImageView
+                            android:id="@+id/walletStartScanCamera"
+                            android:layout_alignParentRight="true"
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            android:padding="5dp"
+                            android:background="@drawable/rounded_textedit_input_grey"
+                            android:src="@drawable/ic_camera_alt_black_24dp"/>
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="15dp">
+
+                        <EditText
+                            android:id="@+id/walletAmount"
+                            android:inputType="numberDecimal"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:paddingLeft="15dp"
+                            android:paddingRight="15dp"
+                            android:layout_marginRight="85dp"
+                            android:background="@drawable/rounded_textedit_input_grey"
+                            android:hint="@string/wallet_amount"
+                            />
+
+                        <Button
+                            android:id="@+id/amountButtonMax"
+                            android:layout_width="70dp"
+                            android:layout_height="50dp"
+                            android:layout_alignParentRight="true"
+                            android:background="@drawable/button_rounded_green"
+                            android:text="@string/wallet_max"
+                            android:textColor="#FFFFFF" />
+
+                    </RelativeLayout>
+
+                    <Button
+                        android:id="@+id/walletSend"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:layout_marginTop="15dp"
+                        android:background="@drawable/button_rounded_green"
+                        android:text="@string/wallet_send"
+                        android:textColor="#FFFFFF" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </RelativeLayout>
+    </ScrollView>
+</RelativeLayout>

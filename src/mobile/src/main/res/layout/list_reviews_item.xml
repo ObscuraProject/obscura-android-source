@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+
+    <data>
+        <variable name="itemReviews" type="market.free.tochka.models.RatingReview"/>
+    </data>
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:orientation="vertical"
+        android:paddingTop="10dp"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:id="@+id/reviewsBackground"
+        android:background="#FFFFFF">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:orientation="horizontal">
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/imgShopAvatar"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                app:imageAvatarUrl="@{itemReviews.user.username}"
+                android:src="@mipmap/ic_launcher_round"
+                app:civ_border_color="@android:color/transparent"
+                app:civ_border_width="3dp" />
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="15dp"
+                android:orientation="vertical">
+                <TextView
+                    android:id="@+id/itemShopName"
+                    android:textSize="15dp"
+                    android:textStyle="bold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/black"
+                    android:text="@{'@'+itemReviews.user.username}"/>
+                <TextView
+                    android:id="@+id/itemRateData"
+                    android:paddingTop="5dp"
+                    android:textSize="15dp"
+                    android:textStyle="bold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/basicGreenColor"
+                    android:text="@{itemReviews.created_at}"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/itemTextReview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@{itemReviews.itemReview}"
+            android:ellipsize="end"/>
+
+        <RatingBar
+            android:layout_marginTop="5dp"
+            android:id="@+id/ratingBar"
+            style="?android:attr/ratingBarStyleIndicator"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"
+            android:layout_below="@+id/rate_me"
+            android:isIndicator="true"
+            android:numStars="5"
+            android:padding="0dp"
+            android:scaleX=".4"
+            android:scaleY=".4"
+            android:stepSize="1.0"
+            android:rating="@{itemReviews.itemScore}"
+            android:theme="@style/RatingBar"
+            android:transformPivotX="0dp"
+            android:transformPivotY="0dp" />
+    </LinearLayout>
+</layout>

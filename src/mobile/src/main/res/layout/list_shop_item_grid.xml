@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout>
+    <data>
+        <variable name="item" type="market.free.tochka.models.Item"/>
+    </data>
+    <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent">
+        <LinearLayout
+            android:id="@+id/shopItemBackground"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:orientation="vertical"
+            android:paddingTop="10dp"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:background="@drawable/layout_bg_start_login_reg">
+
+            <TextView
+                android:id="@+id/tovarID"
+                android:text="@{item.itemIdHash}"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="gone"/>
+
+            <market.free.tochka.helpers.SquareImageView
+                android:id="@+id/imgShopItem"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:maxHeight="400dp"
+                android:scaleType="fitXY"
+                app:imageItemUrl="@{item.itemImagePath}"
+                android:src="@drawable/image_loading"
+                android:background="@drawable/rounded_image"
+                android:adjustViewBounds="true" />
+
+            <TextView
+                android:layout_marginTop="10dp"
+                android:id="@+id/itemShopText"
+                android:layout_width="wrap_content"
+                android:textSize="15dp"
+                android:textStyle="bold"
+                android:maxLines="2"
+                android:text="@{item.name}"
+                android:layout_height="wrap_content" />
+            <TextView
+                android:visibility="gone"
+                android:id="@+id/itemShopDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@{item.description}"
+                android:maxLines="2"
+                android:lines="2"
+                android:ellipsize="end"/>
+            <RelativeLayout
+                android:layout_height="match_parent"
+                android:layout_width="match_parent">
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentLeft="true"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/itemShopPrice"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:padding="0dp"
+                        android:text="@{item.priceMin + `-` + item.priceMax + `$`}"
+                        android:textColor="@color/black"
+                        android:textSize="25dp"
+                        android:textStyle="bold" />
+                    <!--<TextView
+                        android:padding="5dp"
+                        android:textSize="15dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/black"
+                        android:text="Rate 4/5"/>-->
+                    <RatingBar
+                        android:id="@+id/ratingBar"
+                        style="?android:attr/ratingBarStyleIndicator"
+                        android:layout_width="wrap_content"
+                        android:layout_height="30dp"
+                        android:layout_below="@+id/rate_me"
+                        android:isIndicator="true"
+                        android:numStars="5"
+                        android:padding="0dp"
+                        android:scaleX=".4"
+                        android:scaleY=".4"
+                        android:stepSize="1.0"
+                        android:rating="@{item.storeScoreFloat}"
+                        android:theme="@style/RatingBar"
+                        android:transformPivotX="0dp"
+                        android:transformPivotY="0dp" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/itemStoreInfo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:orientation="horizontal">
+                    <de.hdodenhof.circleimageview.CircleImageView
+                        xmlns:app="http://schemas.android.com/apk/res-auto"
+                        android:id="@+id/imgShopAvatar"
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        app:imageAvatarUrl="@{item.storename}"
+                        android:src="@mipmap/ic_launcher_round"
+                        app:civ_border_color="@android:color/transparent"
+                        app:civ_border_width="3dp" />
+                </LinearLayout>
+            </RelativeLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</layout>

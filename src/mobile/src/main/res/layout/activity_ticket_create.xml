@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activity.ActivityTicketCreate">
+
+    <RelativeLayout
+        android:id="@+id/linlaHeaderProgress"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="visible" >
+
+        <ProgressBar
+            android:id="@+id/pbHeaderProgress"
+            android:indeterminate="true"
+            android:indeterminateDrawable="@drawable/loading_process"
+            android:layout_width="42dp"
+            android:layout_height="42dp" >
+        </ProgressBar>
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/ticketBackground"
+        android:layout_marginBottom="50dp"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        android:padding="15dp">
+        <EditText
+            android:id="@+id/ticketTitle"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Title"
+            android:paddingLeft="15dp"
+            android:background="@drawable/rounded_textedit_input_grey"/>
+        <RelativeLayout
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+            <androidx.appcompat.widget.AppCompatSpinner
+                android:id="@+id/ticketSelectPayment"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/rounded_textedit_input_grey" />
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="15dp"
+                android:src="@drawable/ic_keyboard_arrow_right_black_24dp"/>
+        </RelativeLayout>
+        <EditText
+            android:id="@+id/ticketDescription"
+            android:gravity="start"
+            android:textAlignment="gravity"
+            android:layout_marginTop="15dp"
+            android:layout_weight="1"
+            android:paddingLeft="15dp"
+            android:paddingTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:hint="Description problem"
+            android:background="@drawable/rounded_textedit_input_grey"/>
+        <LinearLayout
+            android:visibility="gone"
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+            <ImageView
+                android:id="@+id/captcha"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="50dp"/>
+            <EditText
+                android:id="@+id/ticketCaptcha"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:inputType="number"
+                android:paddingLeft="15dp"
+                android:background="@drawable/rounded_textedit_input_grey"
+                android:hint="@string/prompt_captcha"/>
+        </LinearLayout>
+        <Button
+            android:layout_marginTop="15dp"
+            android:id="@+id/ticket_save"
+            android:background="@drawable/button_rounded_green"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:textColor="@color/white"
+            android:text="SAVE"/>
+    </LinearLayout>
+
+    <include layout="@layout/menu_bottom" />
+</RelativeLayout>

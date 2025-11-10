@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activity.ActivityTicket">
+
+    <RelativeLayout
+        android:id="@+id/linlaHeaderProgress"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="visible" >
+
+        <ProgressBar
+            android:id="@+id/pbHeaderProgress"
+            android:indeterminate="true"
+            android:indeterminateDrawable="@drawable/loading_process"
+            android:layout_width="42dp"
+            android:layout_height="42dp" >
+        </ProgressBar>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="50dp"
+        android:id="@+id/mainContent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@color/grey">
+
+        <RelativeLayout
+            android:id="@+id/container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:background="@color/basicGreenColor">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+                    <RelativeLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent">
+                        <de.hdodenhof.circleimageview.CircleImageView
+                            android:layout_marginLeft="5dp"
+                            android:layout_centerVertical="true"
+                            android:id="@+id/imgShopAvatar"
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            android:src="@drawable/ic_help_outline_black_24dp"
+                            app:civ_border_color="@android:color/transparent"
+                            app:civ_border_width="3dp" />
+                    </RelativeLayout>
+                    <LinearLayout
+                        android:layout_marginLeft="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+                        <TextView
+                            android:id="@+id/pmNick"
+                            android:layout_width="wrap_content"
+                            android:layout_height="30dp"
+                            android:textAlignment="gravity"
+                            android:gravity="bottom"
+                            android:textSize="18dp"
+                            android:textStyle="bold"
+                            android:textColor="#FFFFFF"
+                            android:text="title"/>
+                        <TextView
+                            android:id="@+id/pmLastSeen"
+                            android:layout_width="wrap_content"
+                            android:layout_height="30dp"
+                            android:textAlignment="gravity"
+                            android:gravity="top"
+                            android:textSize="11dp"
+                            android:textColor="#FFFFFF"
+                            android:text="sstatus"/>
+                    </LinearLayout>
+                </LinearLayout>
+                <ImageView
+                    android:visibility="gone"
+                    android:id="@+id/chatSecuredButton"
+                    android:layout_alignParentRight="true"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:padding="10dp"
+                    android:src="@drawable/ic_lock_open_black_24dp"/>
+            </RelativeLayout>
+
+            <com.stfalcon.chatkit.messages.MessagesList
+                android:id="@+id/messagesList"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginBottom="50dp"
+                android:paddingBottom="5dp"
+                android:layout_marginTop="60dp"
+                app:incomingDefaultBubbleColor="@color/green"
+                app:incomingDefaultBubblePressedColor="@color/green_dark"
+                app:incomingDefaultBubbleSelectedColor="@color/gray_dark_transparent"
+                app:incomingDefaultImageOverlayPressedColor="@color/black_10"
+                app:incomingDefaultImageOverlaySelectedColor="@color/gray_transparent"
+                app:incomingTextColor="@color/white"
+                app:incomingTextLinkColor="@color/brown"
+                /><!-- 100dp -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginBottom="50dp"
+                android:layout_alignParentBottom="true"
+                android:background="@color/dark_grey_alpha"
+                /> <!-- 100dp -->
+
+            <LinearLayout
+                android:visibility="gone"
+                android:layout_marginBottom="50dp"
+                android:layout_alignParentBottom="true"
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:background="@color/white"
+                android:layout_height="50dp">
+                <ImageView
+                    android:id="@+id/captcha"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"/>
+                <EditText
+                    android:layout_marginRight="10dp"
+                    android:layout_marginBottom="55dp"
+                    android:layout_marginTop="5dp"
+                    android:id="@+id/ticketCaptcha"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="35dp"
+                    android:inputType="number"
+                    android:paddingLeft="15dp"
+                    android:background="@drawable/rounded_textedit_input_grey"
+                    android:hint="@string/prompt_captcha"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginBottom="50dp"
+                android:layout_alignParentBottom="true"
+                android:background="@color/dark_grey_alpha"
+                />
+
+            <TextView
+                android:visibility="gone"
+                android:id="@+id/chatSendMessage"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_alignParentBottom="true"
+                android:gravity="center_vertical|center_horizontal"
+                android:textAlignment="gravity"
+                android:text="@string/payment_chat_wait_message_sending"/>
+
+            <com.stfalcon.chatkit.messages.MessageInput
+                android:id="@+id/chatInput"
+                android:background="#FFFFFF"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                app:inputHint="@string/payment_chat_type_a_message"/>
+
+        </RelativeLayout>
+    </LinearLayout>
+    </RelativeLayout>
+    <include layout="@layout/menu_bottom" />
+</RelativeLayout>

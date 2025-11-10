@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/backgroundMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:paddingLeft="15dp"
+    android:paddingRight="15dp">
+    <RelativeLayout
+        android:layout_marginTop="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/mainContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <EditText
+                android:id="@+id/packageEditTitle"
+                android:paddingLeft="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/rounded_textedit_input_grey"
+                android:hint="@string/package_edit_edit_title"/>
+
+            <LinearLayout
+                android:layout_marginTop="15dp"
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <EditText
+                    android:id="@+id/packageEditPrice"
+                    android:paddingLeft="15dp"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:inputType="numberDecimal"
+                    android:layout_height="50dp"
+                    android:layout_marginRight="7dp"
+                    android:background="@drawable/rounded_textedit_input_grey"
+                    android:hint="@string/package_edit_edit_price"/>
+                <Spinner
+                    android:id="@+id/packageCurrency"
+                    android:layout_marginLeft="7dp"
+                    android:background="@drawable/rounded_textedit_input_grey"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="50dp"
+                    android:text="USD"
+                    android:gravity="center_vertical"
+                    android:textAlignment="gravity"
+                    android:paddingLeft="15dp"/>
+            </LinearLayout>
+
+            <androidx.appcompat.widget.AppCompatAutoCompleteTextView
+                android:layout_marginTop="15dp"
+                android:id="@+id/textEditShipmentFrom"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:drawableRight="@drawable/ic_keyboard_arrow_right_black_24dp"
+                android:inputType="text"
+                android:hint="@string/package_edit_shipping_from"
+                android:gravity="center_vertical"
+                android:paddingLeft="15dp"
+                android:background="@drawable/rounded_textedit_input_grey"
+                android:maxLines="1"
+                android:singleLine="true" />
+
+            <androidx.appcompat.widget.AppCompatAutoCompleteTextView
+                android:layout_marginTop="15dp"
+                android:id="@+id/textEditShipmentTo"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:drawableRight="@drawable/ic_keyboard_arrow_right_black_24dp"
+                android:inputType="text"
+                android:hint="@string/package_edit_shipping_to"
+                android:gravity="center_vertical"
+                android:paddingLeft="15dp"
+                android:background="@drawable/rounded_textedit_input_grey"
+                android:maxLines="1"
+                android:singleLine="true" />
+
+            <Button
+                android:layout_marginTop="15dp"
+                android:id="@+id/package_item_delete"
+                android:background="@drawable/rounded_button_red"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:textColor="@color/white"
+                android:text="DELETE"/>
+
+            <Button
+                android:layout_marginTop="15dp"
+                android:id="@+id/package_item_save"
+                android:background="@drawable/button_rounded_green"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:textColor="@color/white"
+                android:text="SAVE"/>
+
+        </LinearLayout>
+
+        <include layout="@layout/content_loader" />
+
+        <include layout="@layout/menu_bottom" />
+    </RelativeLayout>
+</RelativeLayout>
